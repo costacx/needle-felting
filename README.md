@@ -53,6 +53,20 @@ More prompts, and a step-by-step guide, in the [mini manual](skills/needle-felti
 |---|---|---|
 | ![The needle shaping a ball of loose wool](media/frame-1.jpg) | ![The finished robot in the garden, with the bee](media/frame-2.jpg) | ![The signature on a felt curtain](media/frame-3.jpg) |
 
+## Second example: First Snow
+
+<p align="center"><img src="media/fox.webp" width="300" alt="A wool fox with a striped scarf trots through a snowy forest, jumps over a log, sneezes when a snowflake lands on its nose, and looks out of a heap of snow"></p>
+
+<p align="center"><a href="media/fox.mp4">Watch the full video with sound</a></p>
+
+The same wool, on the move. In the garden everything happens in one place; here the fox trots and jumps over a log while hills, trees and snow slide past, each layer at its own speed. The legs, the tail and the scarf are separate pieces that turn at the joint. A snowflake on the nose brings a sneeze, and the sneeze brings down all the snow for the signature.
+
+| | | |
+|---|---|---|
+| ![The fox jumping over a snowy log](media/fox-frame-1.jpg) | ![The fox with a snowflake on its nose, in front of a robin](media/fox-frame-2.jpg) | ![The fox looking out of the snow with the robin on its head, and the signature](media/fox-frame-3.jpg) |
+
+All ten moments are in its [storyboard](media/fox-storyboard.jpg), and the code is in [`fox.js`](skills/needle-felting/assets/fox.js).
+
 ## Try it without an agent
 
 You need Python, Chrome and ffmpeg.
