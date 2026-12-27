@@ -24,7 +24,7 @@ Or copy `skills/needle-felting/` into your agent's skills folder. In the Claude 
 
 > Use the needle-felting skill. Turn my logo into fluffy wool letters that pop in one by one on a sheet of navy felt. 4 seconds, 1080x1920.
 
-More prompts, and a step-by-step guide, in the [mini manual](skills/needle-felting/MANUAL.md).
+More prompts, and a step-by-step guide, in the [mini manual](skills/needle-felting/MANUAL.md). Fibres, edges, volume and light are in the [style reference](skills/needle-felting/references/style.md).
 
 ## How a character is built
 
