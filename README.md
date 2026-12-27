@@ -24,6 +24,17 @@ Or copy `skills/needle-felting/` into your agent's skills folder. In the Claude 
 
 More prompts, and a step-by-step guide, in the [mini manual](skills/needle-felting/MANUAL.md).
 
+## How a character is built
+
+<p align="center"><img src="media/build-up.jpg" width="700" alt="A hedgehog in six numbered steps, from flat paper shapes to a finished wool character in an autumn set"></p>
+
+1. Break the character into simple shapes, one colour each. Every shape will be a separate piece.
+2. Start from loose wool, with stray fibres everywhere.
+3. Felt it. Each piece becomes a firm volume, and throws a shadow on the one behind.
+4. Give each part its material: curly yarn for the back, combed wool for the face, patches of dyed wool.
+5. Add the small things at the end: a leaf of flat felt, the ear, the nose, a glass bead for the eye.
+6. Put it on the set, between things out of focus and things that are close.
+
 ## What it does
 
 - **Any silhouette becomes wool:** it gets volume, thousands of combed fibres, needle marks and a halo of fuzz.
