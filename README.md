@@ -81,6 +81,17 @@ For the second example, a fox in the snow, add `--page fox.html` to either comma
 
 To play it live, run `python3 -m http.server -d skills/needle-felting/assets` and open `http://localhost:8000`. It needs a few seconds to make the wool.
 
+## More animation skills
+
+| Skill | Look |
+|---|---|
+| [claymation](https://github.com/costacx/claymation) | plasticine sculpted by hand, fingerprints included |
+| [cubism](https://github.com/costacx/cubism) | front and profile at once, in bold colour planes |
+| [linocut](https://github.com/costacx/linocut) | white cuts carved into black ink |
+| [pixel-art](https://github.com/costacx/pixel-art) | a true 180x320 grid, dithering and sprites |
+
+They install the same way: `npx skills add costacx/<name>`.
+
 ## Credits
 
 Made by Ricardo Xalma, [CostaCX](https://costacx.com). Same family: [pixel-art](https://github.com/costacx/pixel-art), [linocut](https://github.com/costacx/linocut), [cubism](https://github.com/costacx/cubism) and [claymation](https://github.com/costacx/claymation).
