@@ -14,7 +14,7 @@ metadata:
 
 # Needle Felting
 
-Felted wool is **a soft volume covered with fibres that never quite lie flat**. You give a silhouette and a colour; `assets/felt.js` puffs it up, combs thousands of fibres over it and lets the fuzz grow out of the edge. `assets/stage.js` is the set and the clock, and `assets/scene.js` a finished example.
+Felted wool is **a soft volume covered with fibres that never quite lie flat**. You give a silhouette and a colour; `assets/felt.js` puffs it up, combs thousands of fibres over it and lets the fuzz grow out of the edge. `assets/stage.js` is the set and the clock, and `assets/scene.js` a finished example. A second one, `assets/fox.js`, has an animal that walks and jumps while the set slides past: start from it for animals, journeys and snow.
 
 Answer, and write the lettering, in the user's language.
 

@@ -63,6 +63,8 @@ python3 skills/needle-felting/scripts/capture.py skills/needle-felting/assets sh
 python3 skills/needle-felting/scripts/capture.py skills/needle-felting/assets video   # 1080x1920 MP4
 ```
 
+For the second example, a fox in the snow, add `--page fox.html` to either command.
+
 To play it live, run `python3 -m http.server -d skills/needle-felting/assets` and open `http://localhost:8000`. It needs a few seconds to make the wool.
 
 ## Credits

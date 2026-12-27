@@ -44,7 +44,7 @@ The edge is where felt is won or lost. Look at it first.
 - **Build with balls.** A body is one big piece and a few small ones pushed into it. If a silhouette needs more than ten points, it is two pieces.
 - **Overlap by a fifth.** A leg starts well inside the body, and its top end stays hidden.
 - **Nothing is thinner than 10 units.** Whiskers, beaks and stalks are fat. The smallest things are beads.
-- **Order, from back to front:** far legs, tail, body, near legs, scarf, head, muzzle, nose.
+- **Order, from back to front:** far legs, tail, body, near legs, scarf, head, muzzle, nose. [`fox.js`](../assets/fox.js) has the whole list.
 - **Turning a limb.** Turn it around a point inside the body, with `px` and `py`. Keep it under 0.5 radians for a walk, and up to 1 for a jump.
 
 ## 4. Light
