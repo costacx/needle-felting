@@ -1,0 +1,59 @@
+# Needle Felting
+
+**A needle felting animation skill for AI agents.** Soft wool characters built from thousands of fibres, fuzzy edges, felt leaves and a miniature set. All in code: no image generator, no filter, no footage.
+
+<p align="center"><img src="media/demo.webp" width="300" alt="A needle pokes a loose ball of wool until it becomes a robot; a flower and a mushroom grow, a bee flies in, and a felt curtain closes"></p>
+
+<p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
+
+<p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
+
+## Install
+
+```bash
+npx skills add costacx/needle-felting
+```
+
+Or copy `skills/needle-felting/` into your agent's skills folder. In the Claude app, zip that folder and upload it as a skill.
+
+## Ask for it
+
+> Use the needle-felting skill. Make a vertical 8-second video: a loose ball of orange wool is poked by a needle until it becomes a sleeping fox. Then it opens one eye and yawns. Autumn leaves of flat felt around it.
+
+> Use the needle-felting skill. Turn my logo into fluffy wool letters that pop in one by one on a sheet of navy felt. 4 seconds, 1080x1920.
+
+More prompts, and a step-by-step guide, in the [mini manual](skills/needle-felting/MANUAL.md).
+
+## What it does
+
+- **Any silhouette becomes wool:** it gets volume, thousands of combed fibres, needle marks and a halo of fuzz.
+- **Three materials:** round felted wool, flat sheets of felt with creases, and curly yarn.
+- **From raw wool to character:** loose fibres that tighten with every jab of the needle.
+- **Fuzz that breathes**, as in real stop-motion, because each piece has several versions of its fibres.
+- **Fat wool lettering**, letter by letter.
+- **Miniature look:** out-of-focus garden, soft shadows and warm light.
+- **MP4 export** in any size, with simple synthesised sounds.
+
+## Frames
+
+| | | |
+|---|---|---|
+| ![The needle shaping a ball of loose wool](media/frame-1.jpg) | ![The finished robot in the garden, with the bee](media/frame-2.jpg) | ![The signature on a felt curtain](media/frame-3.jpg) |
+
+## Try it without an agent
+
+You need Python, Chrome and ffmpeg.
+
+```bash
+pip install -r skills/needle-felting/scripts/requirements.txt
+python3 skills/needle-felting/scripts/capture.py skills/needle-felting/assets sheet   # contact sheet
+python3 skills/needle-felting/scripts/capture.py skills/needle-felting/assets video   # 1080x1920 MP4
+```
+
+To play it live, run `python3 -m http.server -d skills/needle-felting/assets` and open `http://localhost:8000`. It needs a few seconds to make the wool.
+
+## Credits
+
+Made by Ricardo Xalma, [CostaCX](https://costacx.com). Same family: [pixel-art](https://github.com/costacx/pixel-art), [linocut](https://github.com/costacx/linocut), [cubism](https://github.com/costacx/cubism) and [claymation](https://github.com/costacx/claymation).
+
+MIT licensed. See [NOTICE](NOTICE.md) for the fonts and the CostaCX brand.
