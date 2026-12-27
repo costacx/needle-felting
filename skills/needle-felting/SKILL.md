@@ -37,7 +37,7 @@ Answer, and write the lettering, in the user's language.
 5. **Contact sheet:** `python3 scripts/capture.py FOLDER sheet 1 3 5`. Look at one frame at full size too: `sheet 3 --size 1080x1920 --stills`.
 6. **Video:** `python3 scripts/capture.py FOLDER video` writes `video.mp4` with sound. Watch it before delivering it.
 
-`MANUAL.md` has every tool, a worked example and ready-made prompts.
+`MANUAL.md` has every tool, a worked example and ready-made prompts. Read `references/style.md` before choosing materials, edges, volume and shadows, or when a piece looks like plastic or like fur.
 
 ## How it moves
 
