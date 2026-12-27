@@ -8,6 +8,8 @@
 
 <p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
 
+The storyboard reads from left to right, top row first. A needle pokes a ball of loose wool, and with every jab it gets firmer and squarer until it is a head. The face comes next, and the head jumps up. In the second row it already stands on its new body while a flower and a mushroom grow and a bee comes to visit. Then two sheets of felt close like a curtain, and the robot signs in front of them.
+
 ## Install
 
 ```bash
